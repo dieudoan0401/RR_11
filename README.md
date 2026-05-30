@@ -43,7 +43,7 @@ Anyone who clones this repository can recreate the same environment by running:
 uv sync
 ```
 
-## Example output
+## Output
 
 The script prints:
 - dataset shape
